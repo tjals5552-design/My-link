@@ -1,0 +1,39 @@
+# dependencies
+my-profile/node_modules/
+my-profile/.pnp
+my-profile/.pnp.*
+my-profile/.yarn/*
+!my-profile/.yarn/patches
+!my-profile/.yarn/plugins
+!my-profile/.yarn/releases
+!my-profile/.yarn/versions
+
+# testing
+my-profile/coverage/
+
+# next.js
+my-profile/.next/
+my-profile/out/
+
+# production
+my-profile/build/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+my-profile/.env*
+
+# vercel
+my-profile/.vercel/
+
+# typescript
+my-profile/*.tsbuildinfo
+my-profile/next-env.d.ts
